@@ -1,0 +1,29 @@
+{
+  "app": "custom-box",
+  "version": 1,
+  "params": {
+    "width": 180,
+    "length": 130,
+    "height": 90,
+    "cornerRadius": 12,
+    "cutCorners": false,
+    "cornerCut": 15,
+    "wall": 1.6,
+    "floor": 1.6,
+    "wallType": "scallops",
+    "reliefDepth": 2,
+    "reliefSpacing": 12,
+    "openingSize": 10,
+    "openingGap": 2.4,
+    "handles": true,
+    "handleSide": "x",
+    "handleWidth": 50,
+    "handleHeight": 22,
+    "handleRadius": 11,
+    "handleDrop": 14,
+    "beadTop": true,
+    "beadBottom": true,
+    "beadDiameter": 4,
+    "beadSlope": true
+  }
+}

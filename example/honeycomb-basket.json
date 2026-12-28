@@ -1,0 +1,29 @@
+{
+  "app": "custom-box",
+  "version": 1,
+  "params": {
+    "width": 160,
+    "length": 120,
+    "height": 90,
+    "cornerRadius": 10,
+    "cutCorners": false,
+    "cornerCut": 15,
+    "wall": 1.6,
+    "floor": 1.6,
+    "wallType": "honeycomb",
+    "reliefDepth": 2,
+    "reliefSpacing": 10,
+    "openingSize": 10,
+    "openingGap": 2.4,
+    "handles": true,
+    "handleSide": "x",
+    "handleWidth": 50,
+    "handleHeight": 20,
+    "handleRadius": 10,
+    "handleDrop": 12,
+    "beadTop": true,
+    "beadBottom": true,
+    "beadDiameter": 3.5,
+    "beadSlope": true
+  }
+}

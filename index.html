@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <title>Custom Box</title>
+  </head>
+  <body>
+    <header id="toolbar">
+      <button id="open-params" title="Open box parameters from a JSON file (Ctrl+O)">Open…</button>
+      <button id="save-params" title="Save the box parameters as a JSON file (Ctrl+S)">Save…</button>
+      <button id="defaults" title="Go back to the default box (can be undone)">Defaults</button>
+      <button id="reset-view" title="Show the whole box (Ctrl+0)">Reset view</button>
+      <span id="status" role="status"></span>
+      <button id="export-stl" class="primary" title="Save the box as an STL file (Ctrl+E)" disabled>Export STL…</button>
+    </header>
+    <div id="workspace">
+      <aside id="panel"></aside>
+      <main id="preview">
+        <div id="messages" role="alert"></div>
+        <dl id="facts">
+          <dt>Outside</dt><dd id="outer-size"></dd>
+          <dt>Inside</dt><dd id="inner-size"></dd>
+          <dt>Material</dt><dd id="material"></dd>
+          <dt>Rebuild</dt><dd id="build-time"></dd>
+        </dl>
+      </main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
